@@ -42,7 +42,7 @@
     background:var(--bg);
     color:var(--ink);
     font-family:"Source Sans 3", ui-sans-serif, system-ui, sans-serif;
-    font-size:19px;
+    font-size:20px;
     line-height:1.55;
     -webkit-font-smoothing:antialiased;
     overflow:hidden;
@@ -101,8 +101,8 @@
 
   .slide-inner{ max-width:1180px; margin:0 auto; width:100%; }
 
-  .slide h2{ font-size:clamp(2rem,3.6vw,3.05rem); margin-top:.6rem; line-height:1.05; }
-  .slide .lede{ color:var(--ink-muted); font-size:1.32rem; max-width:66ch; margin-top:.9rem; }
+  .slide h2{ font-size:clamp(2.35rem,3.6vw,3.2rem); margin-top:.6rem; line-height:1.05; }
+  .slide .lede{ color:var(--ink-muted); font-size:1.42rem; max-width:66ch; margin-top:.9rem; }
 
   /* centered slides (title / conclusion) */
   .slide.centered .slide-scroll{ display:flex; align-items:center; }
@@ -113,9 +113,9 @@
     font-family:"JetBrains Mono",monospace; font-size:.92rem; letter-spacing:.15em; text-transform:uppercase;
     color:var(--accent); margin-bottom:1.4rem;
   }
-  .title-h1{ font-size:clamp(2.5rem,6vw,4.6rem); line-height:1.06; }
+  .title-h1{ font-size:clamp(2.85rem,6vw,4.6rem); line-height:1.06; }
   .title-h1 em{ color:var(--accent); font-style:normal; }
-  .title-sub{ margin-top:1.4rem; font-size:1.42rem; color:var(--ink-muted); max-width:58ch; }
+  .title-sub{ margin-top:1.4rem; font-size:1.5rem; color:var(--ink-muted); max-width:58ch; }
   .title-flow{ margin-top:2.4rem; display:flex; align-items:center; gap:.45rem; flex-wrap:wrap; font-family:"JetBrains Mono",monospace; font-size:.92rem; }
   .title-flow .chip{ background:var(--panel); border:1px solid var(--border); padding:.45rem .9rem; border-radius:999px; color:var(--ink); }
   .title-flow .arrow{ color:var(--ink-faint); }
@@ -135,8 +135,8 @@
     border-radius:12px;
     padding:1.25rem 1.4rem;
   }
-  .card h3{ font-size:1.24rem; }
-  .card ul{ margin:.75rem 0 0; padding-left:1.15rem; color:var(--ink-muted); font-size:1.05rem; }
+  .card h3{ font-size:1.34rem; }
+  .card ul{ margin:.75rem 0 0; padding-left:1.15rem; color:var(--ink-muted); font-size:1.12rem; }
   .card li{ margin-bottom:.32rem; }
   .card .tag{
     display:inline-block; font-family:"JetBrains Mono",monospace; font-size:.74rem;
@@ -168,7 +168,7 @@
   }
   .diagram-frame img{ display:block; width:100%; height:auto; min-width:820px; border-radius:6px; cursor:zoom-in; }
   .diagram-frame svg{ display:block; width:100%; height:auto; min-width:820px; }
-  .diagram-caption{ margin-top:.8rem; color:var(--ink-muted); font-size:1.02rem; display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+  .diagram-caption{ margin-top:.8rem; color:var(--ink-muted); font-size:1.1rem; display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
   .diagram-caption .mono{ color:var(--accent); font-size:.85rem; }
 
   .zoom-btn{
@@ -352,8 +352,8 @@
       <!-- Presentation Info -->
       <div style="margin-bottom: 4rem;">
         <div style="font-family: 'JetBrains Mono', monospace; font-size: 1rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.5rem;">Presentation</div>
-        <h1 style="font-size: clamp(2.2rem, 4.5vw, 3.2rem); line-height: 1.2; margin-bottom: 1.5rem; color: var(--ink); text-wrap: balance;">Intelligent Recruitment &amp;<br>Resume Screening Management System</h1>
-        <p style="font-style: italic; color: var(--ink-muted); font-size: 1.15rem; max-width: 75ch; margin: 0 auto; line-height: 1.6; text-wrap: balance;">An AI-assisted platform that manages the complete hiring lifecycle — from job creation and candidate application to automated resume screening, shortlisting, interviews, and final hiring decisions.</p>
+        <h1 style="font-family: 'Sora', sans-serif; font-weight: 800; font-size: clamp(2.6rem, 4.5vw, 3.6rem); line-height: 1.2; margin-bottom: 1.5rem; color: var(--ink); text-wrap: balance;">Intelligent Recruitment &amp; <span style="color: var(--accent);">Resume Screening</span><br>Management System</h1>
+        <p style="font-style: italic; color: var(--ink-muted); font-size: 1.22rem; max-width: 75ch; margin: 0 auto; line-height: 1.6; text-wrap: balance;">An AI-assisted platform that manages the complete hiring lifecycle — from job creation and candidate application to automated resume screening, shortlisting, interviews, and final hiring decisions.</p>
       </div>
 
       <!-- Presenter Info -->
@@ -366,8 +366,8 @@
   </section>
 
   <!-- 01 OVERVIEW -->
-  <section class="slide" id="slide-1">
-    <div class="slide-head"><span class="eyebrow">Project Overview</span><span class="counter">02 / 18</span></div>
+  <section class="slide centered" id="slide-1">
+    <div class="slide-head"><span class="eyebrow">Project Overview</span><span class="counter">02 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>Cutting manual effort, time &amp; bias out of screening</h2>
       <p class="lede">The system pairs ordinary recruitment management with AI-based resume screening and candidate–job matching, so recruiters spend their time on the candidates most likely to fit.</p>
@@ -390,15 +390,15 @@
           <span class="tag candidate">Core Idea</span>
           <h3>One continuous pipeline</h3>
           <div class="actor-flow"><b>Candidate</b> → Resume → AI Screening → Matching → Shortlisting → Interview → <b>Hiring</b></div>
-          <p style="margin-top:1rem; color:var(--ink-muted); font-size:.9rem;">In one sentence: an AI-assisted recruitment platform that manages the complete hiring lifecycle — combining <b style="color:var(--ink);">Software Engineering</b>, <b style="color:var(--ink);">OOA/D</b>, <b style="color:var(--ink);">UML</b>, and <b style="color:var(--ink);">AI-based resume screening</b> into one solution.</p>
+          <p style="margin-top:1rem; color:var(--ink-muted); font-size:1rem;">In one sentence: an AI-assisted recruitment platform that manages the complete hiring lifecycle — combining <b style="color:var(--ink);">Software Engineering</b>, <b style="color:var(--ink);">OOA/D</b>, <b style="color:var(--ink);">UML</b>, and <b style="color:var(--ink);">AI-based resume screening</b> into one solution.</p>
         </div>
       </div>
     </div></div>
   </section>
 
   <!-- 02 REQUIREMENTS -->
-  <section class="slide" id="slide-2">
-    <div class="slide-head"><span class="eyebrow">Requirements &amp; Scope</span><span class="counter">03 / 18</span></div>
+  <section class="slide centered" id="slide-2">
+    <div class="slide-head"><span class="eyebrow">Requirements &amp; Scope</span><span class="counter">03 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>Basic requirements &amp; assumptions</h2>
       <p class="lede">What the system must do, how well it must do it, and what the design takes for granted going in.</p>
@@ -443,8 +443,8 @@
   </section>
 
   <!-- 03 ACTORS -->
-  <section class="slide" id="slide-3">
-    <div class="slide-head"><span class="eyebrow">Major Users</span><span class="counter">04 / 18</span></div>
+  <section class="slide centered" id="slide-3">
+    <div class="slide-head"><span class="eyebrow">Major Users</span><span class="counter">04 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>Four actors, one shared record</h2>
       <p class="lede">Each role has a distinct set of responsibilities, but all four ultimately act on the same underlying application.</p>
@@ -470,8 +470,8 @@
   </section>
 
   <!-- 04 FUNCTIONAL FLOW -->
-  <section class="slide" id="slide-4">
-    <div class="slide-head"><span class="eyebrow">Main Functional Flow</span><span class="counter">05 / 18</span></div>
+  <section class="slide centered" id="slide-4">
+    <div class="slide-head"><span class="eyebrow">Main Functional Flow</span><span class="counter">05 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>From registration to a hiring decision</h2>
       <p class="lede">The system's end-to-end path, with a single decision point where AI screening splits candidates into two tracks.</p>
@@ -499,8 +499,8 @@
   </section>
 
   <!-- 05 AI SCREENING -->
-  <section class="slide" id="slide-5">
-    <div class="slide-head"><span class="eyebrow">The Intelligent Feature</span><span class="counter">06 / 18</span></div>
+  <section class="slide centered" id="slide-5">
+    <div class="slide-head"><span class="eyebrow">The Intelligent Feature</span><span class="counter">06 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>AI-based resume screening</h2>
       <p class="lede">The engine extracts skills, education, experience, certifications, and job-related keywords from a resume, then compares them against a job's requirements.</p>
@@ -517,24 +517,24 @@
   </section>
 
   <!-- 06 UML VIEWS INTRO -->
-  <section class="slide" id="slide-6">
-    <div class="slide-head"><span class="eyebrow">Object-Oriented Analysis</span><span class="counter">07 / 18</span></div>
+  <section class="slide centered" id="slide-6">
+    <div class="slide-head"><span class="eyebrow">Object-Oriented Analysis</span><span class="counter">07 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>Five UML views of this project</h2>
       <p class="lede">Each diagram answers a different question about the same system.</p>
       <div class="grid cols-2" style="margin-top:1.8rem;">
-        <div class="card"><h3>1 · Use Case</h3><p style="color:var(--ink-muted); font-size:.9rem; margin-top:.5rem;">Who interacts with the system and what they do.</p></div>
-        <div class="card"><h3>2 · Class Diagram</h3><p style="color:var(--ink-muted); font-size:.9rem; margin-top:.5rem;">The static structure of the system.</p></div>
-        <div class="card"><h3>3 · Sequence</h3><p style="color:var(--ink-muted); font-size:.9rem; margin-top:.5rem;">How objects communicate in chronological order.</p></div>
-        <div class="card"><h3>4 · Activity</h3><p style="color:var(--ink-muted); font-size:.9rem; margin-top:.5rem;">How the recruitment workflow proceeds.</p></div>
+        <div class="card"><h3>1 · Use Case</h3><p style="color:var(--ink-muted); font-size:1rem; margin-top:.5rem;">Who interacts with the system and what they do.</p></div>
+        <div class="card"><h3>2 · Class Diagram</h3><p style="color:var(--ink-muted); font-size:1rem; margin-top:.5rem;">The static structure of the system.</p></div>
+        <div class="card"><h3>3 · Sequence</h3><p style="color:var(--ink-muted); font-size:1rem; margin-top:.5rem;">How objects communicate in chronological order.</p></div>
+        <div class="card"><h3>4 · Activity</h3><p style="color:var(--ink-muted); font-size:1rem; margin-top:.5rem;">How the recruitment workflow proceeds.</p></div>
       </div>
-      <div class="card" style="margin-top:1rem;"><h3>5 · State Machine</h3><p style="color:var(--ink-muted); font-size:.9rem; margin-top:.5rem;">How an application changes state across its lifecycle.</p></div>
+      <div class="card" style="margin-top:1rem;"><h3>5 · State Machine</h3><p style="color:var(--ink-muted); font-size:1rem; margin-top:.5rem;">How an application changes state across its lifecycle.</p></div>
     </div></div>
   </section>
 
   <!-- 07 USE CASE -->
-  <section class="slide" id="slide-7">
-    <div class="slide-head"><span class="eyebrow">UML View 1</span><span class="counter">08 / 18</span></div>
+  <section class="slide centered" id="slide-7">
+    <div class="slide-head"><span class="eyebrow">UML View 1</span><span class="counter">08 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>Use Case Diagram</h2>
       <p class="lede">Candidate, Recruiter, Hiring Manager, and Administrator each connect to a distinct set of use cases; shared behaviors like AI analysis and notifications are pulled out via «include» relationships.</p>
@@ -552,8 +552,8 @@
   </section>
 
   <!-- 08 CLASS -->
-  <section class="slide" id="slide-8">
-    <div class="slide-head"><span class="eyebrow">UML View 2</span><span class="counter">09 / 18</span></div>
+  <section class="slide centered" id="slide-8">
+    <div class="slide-head"><span class="eyebrow">UML View 2</span><span class="counter">09 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>Class Diagram</h2>
       <p class="lede">User is abstracted into four roles; Application sits at the center, composed from Job, ScreeningResult, and Interview, and produced by the AIResumeScreeningEngine.</p>
@@ -587,8 +587,8 @@
   </section>
 
   <!-- 09 SEQUENCE -->
-  <section class="slide" id="slide-9">
-    <div class="slide-head"><span class="eyebrow">UML View 3</span><span class="counter">10 / 18</span></div>
+  <section class="slide centered" id="slide-9">
+    <div class="slide-head"><span class="eyebrow">UML View 3</span><span class="counter">10 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>Sequence Diagram</h2>
       <p class="lede">Scenario: a candidate applies for a job and the resume is screened — from login through AI analysis to the final notification.</p>
@@ -607,8 +607,8 @@
   </section>
 
   <!-- 10 COLLABORATION -->
-  <section class="slide" id="slide-10">
-    <div class="slide-head"><span class="eyebrow">UML View 3B</span><span class="counter">11 / 18</span></div>
+  <section class="slide centered" id="slide-10">
+    <div class="slide-head"><span class="eyebrow">UML View 3B</span><span class="counter">11 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>Collaboration Diagram</h2>
       <p class="lede">The same "candidate applies, resume is screened" scenario as the Sequence Diagram — read as objects and the links between them, each message numbered along its link, rather than laid out on a timeline.</p>
@@ -730,8 +730,8 @@
   </section>
 
   <!-- 11 ACTIVITY -->
-  <section class="slide" id="slide-11">
-    <div class="slide-head"><span class="eyebrow">UML View 4</span><span class="counter">12 / 18</span></div>
+  <section class="slide centered" id="slide-11">
+    <div class="slide-head"><span class="eyebrow">UML View 4</span><span class="counter">12 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>Activity Diagram</h2>
       <p class="lede">End-to-end workflow across six swimlanes — Candidate, System, AI Engine, Recruiter, Hiring Manager, and Notification Service.</p>
@@ -750,8 +750,8 @@
   </section>
 
   <!-- 12 STATE MACHINE -->
-  <section class="slide" id="slide-12">
-    <div class="slide-head"><span class="eyebrow">UML View 5</span><span class="counter">13 / 18</span></div>
+  <section class="slide centered" id="slide-12">
+    <div class="slide-head"><span class="eyebrow">UML View 5</span><span class="counter">13 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>State Machine Diagram</h2>
       <p class="lede">Every state an Application object can occupy, from creation to a terminal outcome — Hired, Rejected, or Withdrawn.</p>
@@ -770,8 +770,8 @@
   </section>
 
   <!-- 13 LIFECYCLE -->
-  <section class="slide" id="slide-13">
-    <div class="slide-head"><span class="eyebrow">State &amp; Behavior</span><span class="counter">14 / 18</span></div>
+  <section class="slide centered" id="slide-13">
+    <div class="slide-head"><span class="eyebrow">State &amp; Behavior</span><span class="counter">14 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>Application lifecycle</h2>
       <p class="lede">The happy path runs straight through to a hire; screening is the one branch point where a candidate can also exit early.</p>
@@ -783,7 +783,7 @@
         <div class="node">Selected</div><div class="flow-arrow">→</div>
         <div class="node term-good">Hired</div>
       </div>
-      <p style="margin-top:1.6rem; color:var(--ink-muted); font-size:.9rem;">Alternative path out of Screening:</p>
+      <p style="margin-top:1.6rem; color:var(--ink-muted); font-size:1rem;">Alternative path out of Screening:</p>
       <div class="lifecycle">
         <div class="node">Screening</div><div class="flow-arrow">→</div>
         <div class="node term-bad">Rejected</div>
@@ -795,8 +795,8 @@
   </section>
 
   <!-- 14 PROBLEM & SOLUTION -->
-  <section class="slide" id="slide-14">
-    <div class="slide-head"><span class="eyebrow">Motivation</span><span class="counter">15 / 18</span></div>
+  <section class="slide centered" id="slide-14">
+    <div class="slide-head"><span class="eyebrow">Motivation</span><span class="counter">15 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>Problem solved</h2>
       <p class="lede">Traditional recruitment breaks down under volume — this system replaces manual bottlenecks with a structured, AI-assisted pipeline.</p>
@@ -830,8 +830,8 @@
   </section>
 
   <!-- 15 LEARNING -->
-  <section class="slide" id="slide-15">
-    <div class="slide-head"><span class="eyebrow">Reflection</span><span class="counter">16 / 18</span></div>
+  <section class="slide centered" id="slide-15">
+    <div class="slide-head"><span class="eyebrow">Reflection</span><span class="counter">16 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>Learning</h2>
       <p class="lede">What building this model surfaced about modeling itself, not just about the system.</p>
@@ -862,10 +862,10 @@
 
   <!-- 16 CONCLUSION -->
   <section class="slide centered" id="slide-16">
-    <div class="slide-head"><span class="eyebrow">Conclusion</span><span class="counter">17 / 18</span></div>
+    <div class="slide-head"><span class="eyebrow">Conclusion</span><span class="counter">17 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
-      <h2 style="font-size:clamp(2rem,4vw,3.1rem);">An AI-assisted platform for the complete hiring lifecycle</h2>
-      <p class="lede" style="font-size:1.06rem; max-width:70ch;">From job creation and candidate application, through automated resume screening and shortlisting, to interviews and final hiring decisions — modeled end-to-end through five complementary UML views. The result is a single, traceable system where every actor, class, message, activity, and state answers to the same underlying model.</p>
+      <h2 style="font-size:clamp(2.35rem,4vw,3.3rem);">An AI-assisted platform for the complete hiring lifecycle</h2>
+      <p class="lede" style="font-size:1.16rem; max-width:70ch;">From job creation and candidate application, through automated resume screening and shortlisting, to interviews and final hiring decisions — modeled end-to-end through five complementary UML views. The result is a single, traceable system where every actor, class, message, activity, and state answers to the same underlying model.</p>
       <div class="thanks-grid">
         <div><div class="k">Discipline</div>Software Engineering · OOA/D</div>
         <div><div class="k">Modeling</div>Use Case · Class · Sequence · Activity · State Machine</div>
@@ -875,18 +875,48 @@
   </section>
 
   <!-- 17 BIBLIOGRAPHY -->
-  <section class="slide" id="slide-17">
-    <div class="slide-head"><span class="eyebrow">References</span><span class="counter">18 / 18</span></div>
+  <section class="slide centered" id="slide-17">
+    <div class="slide-head"><span class="eyebrow">References</span><span class="counter">18 / 19</span></div>
     <div class="slide-scroll"><div class="slide-inner">
       <h2>Bibliography</h2>
       <p class="lede">The modeling standards and texts this design follows.</p>
-      <ol style="margin-top:1.8rem; padding-left:1.4rem; display:flex; flex-direction:column; gap:.9rem; font-size:1.08rem; color:var(--ink);">
+      <ol style="margin-top:1.8rem; padding-left:1.4rem; display:flex; flex-direction:column; gap:.9rem; font-size:1.15rem; color:var(--ink);">
         <li>Object Management Group (OMG). (2017). <em>Unified Modeling Language (UML), Version 2.5.1</em>. https://www.omg.org/spec/UML/</li>
         <li>Fowler, M. (2003). <em>UML Distilled: A Brief Guide to the Standard Object Modeling Language</em> (3rd ed.). Addison-Wesley.</li>
         <li>Booch, G., Rumbaugh, J., &amp; Jacobson, I. (2005). <em>The Unified Modeling Language User Guide</em> (2nd ed.). Addison-Wesley.</li>
         <li>Sommerville, I. (2015). <em>Software Engineering</em> (10th ed.). Pearson.</li>
         <li>Pressman, R. S., &amp; Maxim, B. R. (2019). <em>Software Engineering: A Practitioner's Approach</em> (9th ed.). McGraw-Hill.</li>
       </ol>
+    </div></div>
+  </section>
+
+  <!-- 18 HOW THIS WAS MADE -->
+  <section class="slide centered" id="slide-18">
+    <div class="slide-head"><span class="eyebrow">Behind the Slides</span><span class="counter">19 / 19</span></div>
+    <div class="slide-scroll"><div class="slide-inner">
+      <h2>How this presentation was made</h2>
+      <p class="lede">The system design, diagrams, and analysis are the authors' own work. AI tools were used to help draft, structure, and polish the written and visual content of this deck.</p>
+      <div class="grid cols-2" style="margin-top:1.8rem;">
+        <div class="card">
+          <span class="tag recruiter">Content &amp; Writing</span>
+          <h3>ChatGPT</h3>
+          <ul>
+            <li>Drafting and refining slide text and explanations</li>
+            <li>Structuring requirements, scope, and use-case descriptions</li>
+            <li>Proofreading and tightening wording across slides</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag candidate">Modeling &amp; Build</span>
+          <h3>Claude</h3>
+          <ul>
+            <li>Building out the UML diagrams (use case, class, sequence, activity, state)</li>
+            <li>Assembling this deck's HTML/CSS/JS structure</li>
+            <li>Iterating on layout, styling, and navigation</li>
+          </ul>
+        </div>
+      </div>
+      <p style="margin-top:1.6rem; color:var(--ink-muted); font-size:1.02rem;">All ideas, design decisions, and final content were reviewed and approved by the authors.</p>
     </div></div>
   </section>
 
